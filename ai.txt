@@ -1,0 +1,3 @@
+# Todos os direitos reservados. Proibido usar este site, o seu código, textos ou imagens para treinar, alimentar ou gerar conteúdo com inteligência artificial.
+User-Agent: *
+Disallow: /
